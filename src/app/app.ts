@@ -8,5 +8,11 @@ import { RouterOutlet } from '@angular/router';
   styleUrl: './app.css'
 })
 export class App {
+  edad = 12;
+  student ="leslie michelle";
   protected readonly title = signal('my-shop');
+
+  hello() {
+    alert('¡Hola Grupo 3601!');
+  }
 }
